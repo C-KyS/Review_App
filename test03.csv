@@ -1,0 +1,5 @@
+Title,Abstract,Authors,Journal,Year,DOI
+A Survey on Vision-Language-Action Models for Embodied AI,本文系统性地梳理了面向具身智能的VLA模型，提出了涵盖组件、控制策略和任务规划的三层分类法...,"Ma, Y., Song, Z., et al.",arXiv (IEEE TPAMI),2025,10.48550/arXiv.2405.14093
+"Vision-Language-Action Models: Concepts, Progress, Applications and Challenges",本综述从五个维度构建了VLA模型的架构，涵盖了从跨模态学习到具身智能体的演进...,"Sapkota, R., Cao, Y., et al.",Cornell University,2024,N/A
+Pure Vision Language Action (VLA) Models: A Comprehensive Survey,探讨了VLA模型如何将VLM从被动序列生成器转变为复杂环境中的主动动作决策代理...,"Zhang, D., Sun, J., et al.",IEEE TPAMI,2025,N/A
+面向具身智能的视觉-语言-动作模型动作表征和生成策略综述,重点分析了VLA模型中的动作表征方式（如离散化、连续化）以及生成策略（如扩散模型、自回归）...,"张文涛, 孙奥兰, 等",计算机应用,2025,10.11844/j.issn.1001-9081
